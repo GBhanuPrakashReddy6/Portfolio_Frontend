@@ -1,6 +1,6 @@
 // Talks to the Spring Boot backend (PortfolioBackend).
-// In dev, Vite proxies /api to http://localhost:8080 (see vite.config.js).
-// In production set VITE_API_URL to the backend's address, e.g. https://api.example.com
+// In dev, Vite proxies /api to the backend (see vite.config.js).
+// In production, Vercel rewrites /api to the backend (see vercel.json).
 const API = `${import.meta.env.VITE_API_URL ?? ''}/api/recommendations`
 
 // The backend creates an anonymous author id on the first submission.
