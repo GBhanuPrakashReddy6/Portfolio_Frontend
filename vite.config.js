@@ -15,7 +15,7 @@ export default defineConfig({
   server: {
     // Forward API calls to the Spring Boot backend during development
     proxy: {
-      '/api': 'http://localhost:8080',
+      '/api': 'https://portfolio-recommendation-evmm.onrender.com',
     },
   },
   resolve: {
